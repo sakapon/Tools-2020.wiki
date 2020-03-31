@@ -1,7 +1,7 @@
 Sudoku Solver is a console app to solve sudoku (number place) problems.
 
 ### Setup
-[Download the app](https://github.com/sakapon/Tools-2020/raw/master/SudokuSolver/SudokuSolver/zip/SudokuSolver-1.0.1.zip).
+[Download the app](https://github.com/sakapon/Tools-2020/raw/master/SudokuSolver/SudokuSolver/zip/SudokuSolver-1.0.2.zip).
 
 ### Usage
 The input is given as files.
@@ -40,6 +40,8 @@ The result will be written to the `Output` folder.
 
 ### System Requirements
 - .NET Framework 4.7
+- .NET Core 2.1
 
 ### Release Notes
+- **v1.0.2** Add .NET Core to target frameworks.
 - **v1.0.1** The first release.
