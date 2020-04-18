@@ -1,7 +1,7 @@
 Sudoku Solver is a console app to solve sudoku (number place) problems.
 
 ### Setup
-[Download the app](https://github.com/sakapon/Tools-2020/raw/master/SudokuSolver/SudokuSolver/zip/SudokuSolver-1.0.2.zip).
+[Download the latest version of the app](https://github.com/sakapon/Tools-2020/tree/master/SudokuSolver/SudokuSolver/zip).
 
 ### Usage
 The input is given as files.
