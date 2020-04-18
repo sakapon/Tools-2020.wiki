@@ -39,6 +39,7 @@ The result will be written to the `Output` folder.
 ```
 
 ### System Requirements
+Any one of the following:
 - .NET Framework 4.7
 - .NET Core 2.1
 
